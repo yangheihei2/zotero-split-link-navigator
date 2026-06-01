@@ -1,0 +1,18 @@
+{
+  "manifest_version": 2,
+  "name": "Split Link Navigator",
+  "version": "1.0.0",
+  "description": "Redirect internal PDF link clicks from the main pane to the secondary pane in vertical split view.",
+  "author": "ylj",
+  "icons": {
+    "48": "content/icon.png",
+    "96": "content/icon.png"
+  },
+  "applications": {
+    "zotero": {
+      "id": "split-link-navigator@zotero-link.dev",
+      "strict_min_version": "8.0",
+      "strict_max_version": "8.*"
+    }
+  }
+}

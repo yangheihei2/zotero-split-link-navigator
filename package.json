@@ -1,0 +1,9 @@
+{
+  "name": "zotero-split-link-navigator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Redirect internal PDF link clicks to the secondary pane in Zotero vertical split view",
+  "scripts": {
+    "build": "bash scripts/build.sh"
+  }
+}
